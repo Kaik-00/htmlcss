@@ -1,0 +1,16 @@
+.strech .caixa{
+    height: auto;
+}
+
+/* Gap */
+.gap{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border: 1px solid blue;
+    gap: 8px;
+}
+
+.gap .caixa{
+    width: 32%;
+}
